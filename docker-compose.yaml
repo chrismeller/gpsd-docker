@@ -43,7 +43,7 @@ services:
        condition: service_healthy
 
   exporter:
-    image: ghcr.io/chrismeller/gpsd-docker/exporter:latest@sha256:29a555da0ae1807150d0c1d340751d64465a25611d7c63add504f5184cc059cc
+    image: ghcr.io/chrismeller/gpsd-docker/exporter:latest@sha256:185ffecef88b7c6b90ec3c391298ce13ddc54df7a749f3e7eecafff1797be87c
     container_name: exporter
     ports:
       - "9978:9978/tcp"
