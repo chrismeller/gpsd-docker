@@ -1,3 +1,15 @@
+# v0.0.37 (Thu Dec 10 2026)
+
+#### 🐛 Bug Fix
+
+- Update dependency node to v24.24.0 [#53](https://github.com/chrismeller/gpsd-docker/pull/53) ([@renovate[bot]](https://github.com/renovate[bot]))
+
+#### Authors: 1
+
+- [@renovate[bot]](https://github.com/renovate[bot])
+
+---
+
 # v0.0.36 (Tue Dec 01 2026)
 
 #### 🐛 Bug Fix
