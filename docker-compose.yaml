@@ -1,6 +1,6 @@
 services:
   gpsd:
-    image: ghcr.io/chrismeller/gpsd-docker/gpsd:latest@sha256:9bd60933661cc2ea3b897fb8135f58104a0d7ba419f57c2682f9b597a127d4be
+    image: ghcr.io/chrismeller/gpsd-docker/gpsd:latest@sha256:ebf8bd5605a42a3fdffd74ceee1e4112f3670982e422f974b012a2f971278c3c
     container_name: gpsd
     devices:
       - /dev/ttyACM0:/dev/ttyACM0
